@@ -1,0 +1,28 @@
+<div class="productos-page">
+
+  <section class="buscador-container">
+    <div class="search-bar">
+      <input type="text" placeholder="Search..." [(ngModel)]="terminoBusqueda" (input)="filtrarProductos()" />
+    </div>
+
+    <div class="categorias-chips">
+      <button (click)="seleccionarCategoria(null)" [class.active]="categoriaSeleccionada === null">Todos</button>
+      <button *ngFor="let cat of categorias" (click)="seleccionarCategoria(cat.Id)"
+        [class.active]="categoriaSeleccionada === cat.Id">
+        {{ cat.Nombre }}
+      </button>
+    </div>
+  </section>
+
+  <section class="grid-productos">
+    <div class="card-producto" *ngFor="let cel of celularesFiltrados">
+      <div *ngFor="let cel of celularesFiltrados">
+        <img [src]="cel.Imagen" [alt]="cel.Nombre" class="celular-foto">
+        <h3>{{ cel.Nombre }}</h3>
+        <p>{{ cel.Descripcion }}</p>
+        <span class="precio">${{ cel.Precio | number:'1.2-2' }}</span>
+      </div>
+    </div>
+  </section>
+
+</div>

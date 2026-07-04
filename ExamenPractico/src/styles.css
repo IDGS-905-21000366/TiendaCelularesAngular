@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Cabecera Premium */
+.navbar-container {
+  background-color: #1a1d20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.logo-section h1 { color: #ffffff; font-size: 24px; margin: 0; }
+.logo-section span { color: #0d6efd; } /* Azul destacado */
+.logo-box { display: none; } /* Quitamos la caja tosca del boceto */
+
+.navigation-menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #dae0e5;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.navigation-menu a:hover, .navigation-menu a.active-link {
+  color: #0d6efd;
+}
+
+/* Sección de Inicio / Banner */
+.inicio-container { padding: 40px 5%; }
+.main-banner {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  border-radius: 12px;
+  padding: 60px 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.main-banner h2 { font-size: 36px; margin-bottom: 10px; }
+
+.destacados-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.destacado-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.destacado-foto, .celular-foto {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Sección de Catálogo / Productos */
+.productos-page { padding: 40px 5%; background-color: #f1f3f5; }
+.buscador-container {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.search-bar input {
+  width: 60%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 1px solid #ced4da;
+  border-radius: 30px;
+  outline: none;
+}
+.search-bar input:focus { border-color: #0d6efd; }
+
+.categorias-chips button {
+  margin: 0 5px;
+  padding: 8px 20px;
+  border: 1px solid #0d6efd;
+  background: transparent;
+  color: #0d6efd;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.categorias-chips button.active, .categorias-chips button:hover {
+  background: #0d6efd;
+  color: white;
+}
+
+.grid-productos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.card-producto {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s;
+}
+.card-producto:hover { transform: translateY(-5px); }
+.producto-info h3 { margin: 10px 0 5px; font-size: 18px; }
+.producto-info p { color: #6c757d; font-size: 14px; }
+.precio { color: #198754; font-weight: bold; font-size: 20px; display: block; margin-top: 10px; }
+
+/* Footer Elegante */
+.footer-container {
+  background-color: #1a1d20;
+  color: #adb5bd;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+}
+.footer-container p { margin: 5px 0; }

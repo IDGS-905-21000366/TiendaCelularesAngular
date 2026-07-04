@@ -1,0 +1,37 @@
+<div class="container my-5">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="card shadow-sm border rounded-4 p-4">
+            <h2 class="fw-bold text-dark mb-3 text-center">Contáctanos</h2>
+            <p class="text-muted text-center mb-4">¿Tienes dudas sobre algún dispositivo? Déjanos un mensaje.</p>
+
+            @if (enviado()) {
+              <div class="alert alert-success text-center rounded-3" role="alert">
+                ¡Gracias por escribirnos! Tu mensaje ha sido enviado con éxito.
+              </div>
+            } @else {
+              <form (ngSubmit)="enviarFormulario()">
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">Nombre Completo</label>
+                  <input type="text" class="form-control" [(ngModel)]="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">Correo Electrónico</label>
+                  <input type="email" class="form-control" [(ngModel)]="correo" name="correo" required placeholder="juan@ejemplo.com">
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">Mensaje</label>
+                  <textarea class="form-control" [(ngModel)]="mensaje" name="mensaje" rows="4" required placeholder="Escribe tu duda aquí..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100 fw-bold py-2 shadow-sm">
+                  Enviar Mensaje
+                </button>
+              </form>
+            }
+          </div>
+        </div>
+      </div>
+    </div>

@@ -1,0 +1,14 @@
+<div class="inicio-container">
+  <div class="main-banner">
+    <h2>Banner</h2>
+    <p>¡Las mejores marcas de Smartphones al alcance de tu mano!</p>
+  </div>
+
+  <div class="destacados-grid">
+    <div class="destacado-card" *ngFor="let prod of productosDestacados">
+      <!-- CORREGIDO: Iniciales en Mayúscula para empatar con el modelo -->
+      <img [src]="prod.Imagen" [alt]="prod.Nombre" class="destacado-foto">
+      <h3>{{ prod.Nombre }}</h3>
+    </div>
+  </div>
+</div>
